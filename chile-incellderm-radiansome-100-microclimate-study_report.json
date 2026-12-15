@@ -852,5 +852,9 @@
       ],
       "conclusion": "La crème Radiansome 100 Microfluidizer d'INCELLDERM démontre une adaptabilité microclimatique supérieure et une crédibilité technique sur le marché chilien, comme en témoignent une note Top-2-Box de 90,5 % pour l'adéquation de la texture et un fort soutien à son système de livraison par nanoliposomes. Cependant, la scalabilité commerciale est actuellement limitée par une sensibilité importante au prix parmi les démographies à revenus moyens à faibles et un manque de notoriété généralisée de la marque, entraînant un Net Promoter Score de -13,5 %. Les recommandations stratégiques incluent l'intensification des campagnes éducatives dirigées par des dermatologues pour combler le fossé de confiance, l'introduction de programmes d'échantillons d'entrée de gamme pour surmonter les obstacles initiaux de coûts, et l'amélioration du contenu numérique reliant explicitement la transparence des ingrédients à la sécurité réglementaire. En ciblant d'abord le secteur des cliniques B2B à forte affinité et les consommateurs aisés, RIMAN peut construire une base de références solide avant une expansion grand public plus large."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
